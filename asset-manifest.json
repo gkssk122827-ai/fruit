@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fruit/static/css/main.e631d1f8.css",
+    "main.js": "/fruit/static/js/main.a9c80521.js",
+    "index.html": "/fruit/index.html",
+    "main.e631d1f8.css.map": "/fruit/static/css/main.e631d1f8.css.map",
+    "main.a9c80521.js.map": "/fruit/static/js/main.a9c80521.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e631d1f8.css",
+    "static/js/main.a9c80521.js"
+  ]
+}
